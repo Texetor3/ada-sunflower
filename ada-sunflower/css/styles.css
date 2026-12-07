@@ -1,0 +1,411 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap');
+
+:root {
+  --cream: #fff9e9;
+  --yellow: #f8d66d;
+  --gold: #e9b943;
+  --pink: #ef9fbd;
+  --brown: #73533c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Quicksand', sans-serif;
+  color: var(--brown);
+}
+
+.welcome-page {
+  min-height: 100vh;
+  padding: 35px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 10% 15%, #fff0bd 0 5%, transparent 6%),
+    radial-gradient(circle at 90% 80%, #ffe5e9 0 7%, transparent 8%),
+    var(--cream);
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 30px 25px;
+  text-align: center;
+  background: rgba(255,255,255,0.75);
+  border: 2px solid white;
+  border-radius: 32px;
+  box-shadow: 0 12px 40px rgba(177, 139, 76, 0.12);
+  position: relative;
+  z-index: 2;
+}
+
+.top-decoration {
+  font-size: 10px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  color: #c39a45;
+}
+
+.welcome-card h1 {
+  font-family: 'Pacifico', cursive;
+  color: #d89b35;
+  font-size: clamp(2rem, 8vw, 3rem);
+  margin: 15px 0 8px;
+}
+
+.welcome-subtitle {
+  color: #a78668;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+
+/* Imagen principal de Ada */
+.main-image-container {
+  width: min(88%, 360px);
+  aspect-ratio: 5 / 8;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 28px;
+  border: 5px solid #ffffff;
+  box-shadow: 0 12px 30px rgba(120, 75, 45, 0.15);
+}
+
+.main-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+
+
+.welcome-message {
+  margin: 20px 0;
+}
+
+.welcome-message p {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.welcome-message span {
+  font-size: 13px;
+  color: #a78668;
+}
+
+.welcome-button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  border-radius: 30px;
+  background: var(--yellow);
+  color: #735329;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 5px 0 var(--gold);
+  transition: 0.2s ease;
+}
+
+.welcome-button:hover {
+  background: #f5ca50;
+  color: #735329;
+  transform: translateY(-3px);
+}
+
+.welcome-button span {
+  margin-left: 5px;
+}
+
+.bottom-decoration {
+  margin: 25px 0 0;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #c5a77e;
+  font-weight: 700;
+}
+
+.footer-text {
+  margin-top: 20px;
+  font-family: 'Pacifico', cursive;
+  color: #c59b54;
+  position: relative;
+  z-index: 2;
+}
+
+.floating {
+  position: absolute;
+  opacity: 0.75;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.flower {
+  font-size: 38px;
+}
+
+.flower-one {
+  top: 8%;
+  left: 8%;
+  transform: rotate(-15deg);
+}
+
+.flower-two {
+  bottom: 10%;
+  right: 8%;
+  transform: rotate(15deg);
+}
+
+.heart {
+  color: #e8a4b7;
+  font-size: 40px;
+}
+
+.heart-one {
+  top: 25%;
+  right: 9%;
+}
+
+.heart-two {
+  bottom: 22%;
+  left: 8%;
+}
+
+@media (max-width: 576px) {
+  .welcome-page {
+    padding: 20px 14px;
+  }
+
+  .welcome-card {
+    padding: 25px 18px;
+    border-radius: 26px;
+  }
+
+  .main-image-container {
+    height: 290px;
+  }
+
+  .flower {
+    font-size: 27px;
+  }
+}
+
+
+/* =====================================
+   ADA SUNFLOWER - PÁGINA DE AGENDA
+===================================== */
+
+.booking-page {
+  min-height: 100vh;
+  background: #fff8e7;
+  background-image:
+    radial-gradient(circle at 10% 15%, #ffe9a6 0, transparent 25%),
+    radial-gradient(circle at 90% 85%, #ffe4c8 0, transparent 28%);
+}
+
+.form-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 38px;
+  background: #fffdf7;
+  border: 2px solid #f5d77e;
+  border-radius: 30px;
+  box-shadow: 0 15px 40px rgba(150, 105, 30, 0.12);
+}
+
+.sunflower-decoration {
+  font-size: 2.3rem;
+  margin-bottom: 12px;
+}
+
+.eyebrow {
+  color: #bd8b28;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.section-title {
+  color: #573b35;
+  font-size: clamp(2rem, 6vw, 2.7rem);
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.subtitle {
+  color: #92766a;
+  margin-bottom: 30px;
+}
+
+.form-label {
+  color: #67483c;
+  font-weight: 700;
+}
+
+.form-control,
+.form-select {
+  min-height: 49px;
+  padding: 12px 15px;
+  border: 1.5px solid #ecd9ad;
+  border-radius: 14px;
+  background-color: #fffaf0;
+  color: #573b35;
+}
+
+textarea.form-control {
+  min-height: 105px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #e8b83f;
+  background-color: #fffdf7;
+  box-shadow: 0 0 0 0.2rem rgba(232, 184, 63, 0.18);
+}
+
+.sunflower-btn {
+  padding: 14px 20px;
+  border: none;
+  border-radius: 50px;
+  background: #f3c94f;
+  color: #563b2d;
+  font-size: 1.05rem;
+  font-weight: 800;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.sunflower-btn:hover {
+  background: #eab936;
+  color: #563b2d;
+  transform: translateY(-2px);
+}
+
+.sunflower-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.form-message {
+  min-height: 24px;
+  font-weight: 700;
+}
+
+.success-message {
+  color: #39834d;
+}
+
+.error-message {
+  color: #c34444;
+}
+
+.back-link {
+  color: #a47736;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #68472e;
+  text-decoration: underline;
+}
+
+.little-note {
+  color: #b49a78;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 576px) {
+  .form-card {
+    padding: 26px 20px;
+    border-radius: 24px;
+  }
+
+  .sunflower-decoration {
+    font-size: 1.9rem;
+  }
+}
+
+/* =====================================
+   CAMPO DE GIRASOLES ANIMADOS 🌻
+===================================== */
+
+.booking-page {
+  position: relative;
+  isolation: isolate;
+  overflow-x: hidden;
+}
+
+.sunflower-field {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.flower {
+  position: absolute;
+  display: block;
+  font-size: 38px;
+  opacity: 0.65;
+  transform-origin: bottom center;
+  animation:
+    sunflowerSway 4s ease-in-out infinite alternate,
+    sunflowerFloat 7s ease-in-out infinite;
+}
+
+/* Posiciones de los girasoles */
+
+.f1  { left: 3%;  top: 8%;  font-size: 55px; animation-delay: 0s; }
+.f2  { left: 15%; top: 65%; font-size: 42px; animation-delay: -2s; }
+.f3  { left: 25%; top: 15%; font-size: 35px; animation-delay: -1s; }
+.f4  { left: 38%; top: 80%; font-size: 52px; animation-delay: -3s; }
+.f5  { left: 52%; top: 7%;  font-size: 45px; animation-delay: -2s; }
+.f6  { left: 65%; top: 75%; font-size: 48px; animation-delay: -1s; }
+.f7  { left: 78%; top: 12%; font-size: 58px; animation-delay: -4s; }
+.f8  { left: 91%; top: 55%; font-size: 43px; animation-delay: -2s; }
+.f9  { left: 8%;  top: 88%; font-size: 36px; animation-delay: -3s; }
+.f10 { left: 30%; top: 45%; font-size: 30px; animation-delay: -1s; }
+.f11 { left: 48%; top: 93%; font-size: 38px; animation-delay: -4s; }
+.f12 { left: 72%; top: 43%; font-size: 34px; animation-delay: -2s; }
+.f13 { left: 96%; top: 5%;  font-size: 35px; animation-delay: -3s; }
+.f14 { left: 19%; top: 35%; font-size: 29px; animation-delay: -2s; }
+.f15 { left: 84%; top: 90%; font-size: 50px; animation-delay: -1s; }
+
+/* Movimiento suave como el viento */
+
+@keyframes sunflowerSway {
+  from {
+    transform: rotate(-13deg);
+  }
+  to {
+    transform: rotate(13deg);
+  }
+}
+
+@keyframes sunflowerFloat {
+  0%, 100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -15px;
+  }
+}
+
+/* Reducir movimiento si el dispositivo lo solicita */
+
+@media (prefers-reduced-motion: reduce) {
+  .flower {
+    animation: none;
+  }
+}
